@@ -1,0 +1,11 @@
+{
+  "name": "domain-posture",
+  "version": "1.0.0",
+  "description": "Check a domain's email and DNS security posture: SPF, DMARC, MTA-STS, TLS-RPT, DNSSEC.",
+  "type": "module",
+  "bin": { "domain-posture": "bin/domain-posture.js" },
+  "engines": { "node": ">=20.0.0" },
+  "scripts": { "test": "node --test test/" },
+  "keywords": ["dns", "dmarc", "spf", "email-security", "osint", "cli"],
+  "license": "MIT"
+}
